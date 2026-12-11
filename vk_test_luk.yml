@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-11T08:14:37+03:00">
+  <shop>
+    <name>Марьин Сад</name>
+    <company>Марьин Сад</company>
+    <url>https://marisad.ru</url>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+    <category id="25">Зелёный лук</category>
+    </categories>
+    <offers>
+    <offer id="155" group_id="155" available="true">
+      <name>Лук зелёный, пучок 100 г</name>
+      <price>60</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>25</categoryId>
+      <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/155_luk-zelenyy.jpg</picture>
+      <description>Свежий зелёный лук пучками — сочные перья для салатов, супов, окрошки и горячей картошки.
+
+• Фасовка: пучок 100 г в плёнке
+• Хранение: в холодильнике, в пакете
+
+Где забрать: Первая Бугульда, ул. Пушкина, 60, пн–пт 10:00–19:00. Оплата при получении. Доставка — по предоплате.</description>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
