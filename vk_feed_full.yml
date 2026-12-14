@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11T08:14:37+03:00">
+<yml_catalog date="2026-12-14T07:28:35+03:00">
   <shop>
     <name>Марьин Сад</name>
     <company>Марьин Сад</company>
@@ -32,6 +32,7 @@
     <offer id="Бл-5а" group_id="1" available="true">
       <name>0,2 л · Бегония Беллекония кремовая</name>
       <price>150</price>
+      <count>15</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/001_begoniya-bellekoniya-kremovaya.jpg</picture>
@@ -50,9 +51,10 @@
       <vendorCode>Бл-5</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Бл-5б" group_id="1" available="true">
+    <offer id="Бл-5б" group_id="1" available="false">
       <name>0,5 л · Бегония Беллекония кремовая</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/001_begoniya-bellekoniya-kremovaya.jpg</picture>
@@ -71,9 +73,10 @@
       <vendorCode>Бл-5</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Бл-5в" group_id="1" available="true">
+    <offer id="Бл-5в" group_id="1" available="false">
       <name>1 л · Бегония Беллекония кремовая</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/001_begoniya-bellekoniya-kremovaya.jpg</picture>
@@ -92,9 +95,10 @@
       <vendorCode>Бл-5</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Бл-5г" group_id="1" available="true">
+    <offer id="Бл-5г" group_id="1" available="false">
       <name>Кашпо 5 л · Бегония Беллекония кремовая</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/001_begoniya-bellekoniya-kremovaya.jpg</picture>
@@ -116,6 +120,7 @@
     <offer id="К-2а" group_id="2" available="true">
       <name>0,2 л · Каллизия ползучая зелёная</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/002_kalliziya-zelenaya-3022.jpg</picture>
@@ -134,9 +139,10 @@
       <vendorCode>К-2</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="К-2б" group_id="2" available="true">
+    <offer id="К-2б" group_id="2" available="false">
       <name>0,5 л · Каллизия ползучая зелёная</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/002_kalliziya-zelenaya-3022.jpg</picture>
@@ -155,9 +161,10 @@
       <vendorCode>К-2</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="К-2в" group_id="2" available="true">
+    <offer id="К-2в" group_id="2" available="false">
       <name>1 л · Каллизия ползучая зелёная</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/002_kalliziya-zelenaya-3022.jpg</picture>
@@ -179,6 +186,7 @@
     <offer id="К-2г" group_id="2" available="true">
       <name>Кашпо 3 л · Каллизия ползучая зелёная</name>
       <price>550</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/002_kalliziya-zelenaya-3022.jpg</picture>
@@ -200,6 +208,7 @@
     <offer id="Т-5а" group_id="5" available="true">
       <name>0,2 л · Традесканция силламонтана «Белый бархат»</name>
       <price>100</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/005_tradeskantsiya-serebristaya.jpg</picture>
@@ -218,9 +227,10 @@
       <vendorCode>Т-5</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Т-5б" group_id="5" available="true">
+    <offer id="Т-5б" group_id="5" available="false">
       <name>0,5 л · Традесканция силламонтана «Белый бархат»</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/005_tradeskantsiya-serebristaya.jpg</picture>
@@ -239,9 +249,10 @@
       <vendorCode>Т-5</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Т-5в" group_id="5" available="true">
+    <offer id="Т-5в" group_id="5" available="false">
       <name>1 л · Традесканция силламонтана «Белый бархат»</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/005_tradeskantsiya-serebristaya.jpg</picture>
@@ -260,9 +271,10 @@
       <vendorCode>Т-5</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Т-5г" group_id="5" available="true">
+    <offer id="Т-5г" group_id="5" available="false">
       <name>Кашпо 3 л · Традесканция силламонтана «Белый бархат»</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/005_tradeskantsiya-serebristaya.jpg</picture>
@@ -284,6 +296,7 @@
     <offer id="№21а" group_id="6" available="true">
       <name>0,2 л · Бегония «Глуар де Лорен»</name>
       <price>150</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/006_begoniya-rozovaya-melkotsvetkovaya.jpg</picture>
@@ -302,9 +315,10 @@
       <vendorCode>№21</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№21б" group_id="6" available="true">
+    <offer id="№21б" group_id="6" available="false">
       <name>0,5 л · Бегония «Глуар де Лорен»</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/006_begoniya-rozovaya-melkotsvetkovaya.jpg</picture>
@@ -323,9 +337,10 @@
       <vendorCode>№21</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№21в" group_id="6" available="true">
+    <offer id="№21в" group_id="6" available="false">
       <name>1 л · Бегония «Глуар де Лорен»</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/006_begoniya-rozovaya-melkotsvetkovaya.jpg</picture>
@@ -344,9 +359,10 @@
       <vendorCode>№21</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№21г" group_id="6" available="true">
+    <offer id="№21г" group_id="6" available="false">
       <name>Кашпо 5 л · Бегония «Глуар де Лорен»</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/006_begoniya-rozovaya-melkotsvetkovaya.jpg</picture>
@@ -368,6 +384,7 @@
     <offer id="№7а" group_id="7" available="true">
       <name>0,2 л · Пилея мелколистная</name>
       <price>100</price>
+      <count>15</count>
       <currencyId>RUB</currencyId>
       <categoryId>20</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/007_pileya-melkolistnaya.jpg</picture>
@@ -386,9 +403,10 @@
       <vendorCode>№7</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№7б" group_id="7" available="true">
+    <offer id="№7б" group_id="7" available="false">
       <name>0,5 л · Пилея мелколистная</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>20</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/007_pileya-melkolistnaya.jpg</picture>
@@ -407,9 +425,10 @@
       <vendorCode>№7</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№7в" group_id="7" available="true">
+    <offer id="№7в" group_id="7" available="false">
       <name>1 л · Пилея мелколистная</name>
       <price>400</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>20</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/007_pileya-melkolistnaya.jpg</picture>
@@ -428,9 +447,10 @@
       <vendorCode>№7</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№7г" group_id="7" available="true">
+    <offer id="№7г" group_id="7" available="false">
       <name>Кашпо 3 л · Пилея мелколистная</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>20</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/007_pileya-melkolistnaya.jpg</picture>
@@ -452,6 +472,7 @@
     <offer id="№8а" group_id="8" available="true">
       <name>0,2 л · Пилея монетолистная</name>
       <price>150</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>20</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/008_pileya-monetolistnaya.jpg</picture>
@@ -472,6 +493,7 @@
     <offer id="№9а" group_id="9" available="true">
       <name>0,2 л · Седум «Еллоу»</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/009_sedum-zheltyy-kashpo.jpg</picture>
@@ -494,6 +516,7 @@
     <offer id="№9б" group_id="9" available="true">
       <name>0,5 л · Седум «Еллоу»</name>
       <price>170</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/009_sedum-zheltyy-kashpo.jpg</picture>
@@ -513,9 +536,10 @@
       <vendorCode>№9</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№9в" group_id="9" available="true">
+    <offer id="№9в" group_id="9" available="false">
       <name>1 л · Седум «Еллоу»</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/009_sedum-zheltyy-kashpo.jpg</picture>
@@ -535,9 +559,10 @@
       <vendorCode>№9</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№9г" group_id="9" available="true">
+    <offer id="№9г" group_id="9" available="false">
       <name>Кашпо 5 л · Седум «Еллоу»</name>
       <price>650</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/009_sedum-zheltyy-kashpo.jpg</picture>
@@ -560,6 +585,7 @@
     <offer id="Б-11а" group_id="11" available="true">
       <name>0,2 л · Бальзамин красно-оранжевый</name>
       <price>100</price>
+      <count>12</count>
       <currencyId>RUB</currencyId>
       <categoryId>16</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/011_balzamin-krasnyy.jpg</picture>
@@ -579,9 +605,10 @@
       <vendorCode>Б-11</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Б-11б" group_id="11" available="true">
+    <offer id="Б-11б" group_id="11" available="false">
       <name>0,5 л · Бальзамин красно-оранжевый</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>16</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/011_balzamin-krasnyy.jpg</picture>
@@ -601,9 +628,10 @@
       <vendorCode>Б-11</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Б-11в" group_id="11" available="true">
+    <offer id="Б-11в" group_id="11" available="false">
       <name>1 л · Бальзамин красно-оранжевый</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>16</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/011_balzamin-krasnyy.jpg</picture>
@@ -623,9 +651,10 @@
       <vendorCode>Б-11</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Б-11г" group_id="11" available="true">
+    <offer id="Б-11г" group_id="11" available="false">
       <name>Кашпо 3 л · Бальзамин красно-оранжевый</name>
       <price>600</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>16</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/011_balzamin-krasnyy.jpg</picture>
@@ -648,6 +677,7 @@
     <offer id="№13а" group_id="13" available="true">
       <name>0,2 л · Гвоздика ампельная малиновая</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/013_gvozdika-rozovaya-podvesnaya.jpg</picture>
@@ -666,9 +696,10 @@
       <vendorCode>№13</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№13б" group_id="13" available="true">
+    <offer id="№13б" group_id="13" available="false">
       <name>0,5 л · Гвоздика ампельная малиновая</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/013_gvozdika-rozovaya-podvesnaya.jpg</picture>
@@ -687,9 +718,10 @@
       <vendorCode>№13</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№13в" group_id="13" available="true">
+    <offer id="№13в" group_id="13" available="false">
       <name>1 л · Гвоздика ампельная малиновая</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/013_gvozdika-rozovaya-podvesnaya.jpg</picture>
@@ -708,9 +740,10 @@
       <vendorCode>№13</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№13г" group_id="13" available="true">
+    <offer id="№13г" group_id="13" available="false">
       <name>Кашпо 5 л · Гвоздика ампельная малиновая</name>
       <price>650</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/013_gvozdika-rozovaya-podvesnaya.jpg</picture>
@@ -732,6 +765,7 @@
     <offer id="№14а" group_id="14" available="true">
       <name>0,2 л · Георгин красный помпонный</name>
       <price>130</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/014_georgin-krasnyy-pomponnyy.jpg</picture>
@@ -751,9 +785,10 @@
       <vendorCode>№14</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№14б" group_id="14" available="true">
+    <offer id="№14б" group_id="14" available="false">
       <name>0,5 л · Георгин красный помпонный</name>
       <price>230</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/014_georgin-krasnyy-pomponnyy.jpg</picture>
@@ -773,9 +808,10 @@
       <vendorCode>№14</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№14в" group_id="14" available="true">
+    <offer id="№14в" group_id="14" available="false">
       <name>1 л · Георгин красный помпонный</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/014_georgin-krasnyy-pomponnyy.jpg</picture>
@@ -795,9 +831,10 @@
       <vendorCode>№14</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№14г" group_id="14" available="true">
+    <offer id="№14г" group_id="14" available="false">
       <name>Кашпо 5 л · Георгин красный помпонный</name>
       <price>600</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/014_georgin-krasnyy-pomponnyy.jpg</picture>
@@ -817,9 +854,10 @@
       <vendorCode>№14</vendorCode>
       <param name="Объём горшка">Кашпо (5 л)</param>
     </offer>
-    <offer id="15-Гх-а" group_id="15" available="true">
+    <offer id="15-Гх-а" group_id="15" available="false">
       <name>0,2 л · Гейхера с красными цветами</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>18</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/015_geykhera-krasnye-tsvety.jpg</picture>
@@ -838,9 +876,10 @@
       <vendorCode>15-Гх</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="15-Гх-б" group_id="15" available="true">
+    <offer id="15-Гх-б" group_id="15" available="false">
       <name>0,5 л · Гейхера с красными цветами</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>18</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/015_geykhera-krasnye-tsvety.jpg</picture>
@@ -862,6 +901,7 @@
     <offer id="Бл-2а" group_id="18" available="true">
       <name>0,2 л · Бегония Беллекония Rose</name>
       <price>150</price>
+      <count>20</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/018_begoniya-belleconia-rose.jpg</picture>
@@ -880,9 +920,10 @@
       <vendorCode>Бл-2</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Бл-2б" group_id="18" available="true">
+    <offer id="Бл-2б" group_id="18" available="false">
       <name>0,5 л · Бегония Беллекония Rose</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/018_begoniya-belleconia-rose.jpg</picture>
@@ -901,9 +942,10 @@
       <vendorCode>Бл-2</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Бл-2в" group_id="18" available="true">
+    <offer id="Бл-2в" group_id="18" available="false">
       <name>1 л · Бегония Беллекония Rose</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/018_begoniya-belleconia-rose.jpg</picture>
@@ -922,9 +964,10 @@
       <vendorCode>Бл-2</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Бл-2г" group_id="18" available="true">
+    <offer id="Бл-2г" group_id="18" available="false">
       <name>Кашпо 5 л · Бегония Беллекония Rose</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/018_begoniya-belleconia-rose.jpg</picture>
@@ -946,6 +989,7 @@
     <offer id="19а" group_id="19" available="true">
       <name>0,2 л · Бегония Беллекония Hot Orange</name>
       <price>150</price>
+      <count>15</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/019_begoniya-bellekoniya-hot-orange.jpg</picture>
@@ -963,9 +1007,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="19б" group_id="19" available="true">
+    <offer id="19б" group_id="19" available="false">
       <name>0,5 л · Бегония Беллекония Hot Orange</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/019_begoniya-bellekoniya-hot-orange.jpg</picture>
@@ -983,9 +1028,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="19в" group_id="19" available="true">
+    <offer id="19в" group_id="19" available="false">
       <name>1 л · Бегония Беллекония Hot Orange</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/019_begoniya-bellekoniya-hot-orange.jpg</picture>
@@ -1003,9 +1049,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="19г" group_id="19" available="true">
+    <offer id="19г" group_id="19" available="false">
       <name>Кашпо 5 л · Бегония Беллекония Hot Orange</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/019_begoniya-bellekoniya-hot-orange.jpg</picture>
@@ -1026,6 +1073,7 @@
     <offer id="Бл-4а" group_id="20" available="true">
       <name>0,2 л · Бегония Беллекония Apricot Blush</name>
       <price>150</price>
+      <count>4</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/020_begoniya-bellekoniya-apricot-blush.jpg</picture>
@@ -1044,9 +1092,10 @@
       <vendorCode>Бл-4</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Бл-4б" group_id="20" available="true">
+    <offer id="Бл-4б" group_id="20" available="false">
       <name>0,5 л · Бегония Беллекония Apricot Blush</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/020_begoniya-bellekoniya-apricot-blush.jpg</picture>
@@ -1065,9 +1114,10 @@
       <vendorCode>Бл-4</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Бл-4в" group_id="20" available="true">
+    <offer id="Бл-4в" group_id="20" available="false">
       <name>1 л · Бегония Беллекония Apricot Blush</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/020_begoniya-bellekoniya-apricot-blush.jpg</picture>
@@ -1086,9 +1136,10 @@
       <vendorCode>Бл-4</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Бл-4г" group_id="20" available="true">
+    <offer id="Бл-4г" group_id="20" available="false">
       <name>Кашпо 5 л · Бегония Беллекония Apricot Blush</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/020_begoniya-bellekoniya-apricot-blush.jpg</picture>
@@ -1110,6 +1161,7 @@
     <offer id="№15а" group_id="21" available="true">
       <name>0,2 л · Бегония элатиор «Коралловый риф»</name>
       <price>150</price>
+      <count>8</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/021_begoniya-krasnaya.jpg</picture>
@@ -1129,9 +1181,10 @@
       <vendorCode>№15</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№15б" group_id="21" available="true">
+    <offer id="№15б" group_id="21" available="false">
       <name>0,5 л · Бегония элатиор «Коралловый риф»</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/021_begoniya-krasnaya.jpg</picture>
@@ -1151,9 +1204,10 @@
       <vendorCode>№15</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№15в" group_id="21" available="true">
+    <offer id="№15в" group_id="21" available="false">
       <name>1 л · Бегония элатиор «Коралловый риф»</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/021_begoniya-krasnaya.jpg</picture>
@@ -1173,9 +1227,10 @@
       <vendorCode>№15</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№15г" group_id="21" available="true">
+    <offer id="№15г" group_id="21" available="false">
       <name>Кашпо 5 л · Бегония элатиор «Коралловый риф»</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/021_begoniya-krasnaya.jpg</picture>
@@ -1198,6 +1253,7 @@
     <offer id="Бл-1а" group_id="22" available="true">
       <name>0,2 л · Бегония Беллекония Red</name>
       <price>150</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/022_begoniya-bl-1-red.jpg</picture>
@@ -1216,9 +1272,10 @@
       <vendorCode>Бл-1</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Бл-1б" group_id="22" available="true">
+    <offer id="Бл-1б" group_id="22" available="false">
       <name>0,5 л · Бегония Беллекония Red</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/022_begoniya-bl-1-red.jpg</picture>
@@ -1237,9 +1294,10 @@
       <vendorCode>Бл-1</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Бл-1в" group_id="22" available="true">
+    <offer id="Бл-1в" group_id="22" available="false">
       <name>1 л · Бегония Беллекония Red</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/022_begoniya-bl-1-red.jpg</picture>
@@ -1258,9 +1316,10 @@
       <vendorCode>Бл-1</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Бл-1г" group_id="22" available="true">
+    <offer id="Бл-1г" group_id="22" available="false">
       <name>Кашпо 5 л · Бегония Беллекония Red</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/022_begoniya-bl-1-red.jpg</picture>
@@ -1282,6 +1341,7 @@
     <offer id="К-23а" group_id="23" available="true">
       <name>0,2 л · Каллизия Голд</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/023_kalliziya-gold.jpg</picture>
@@ -1300,9 +1360,10 @@
       <vendorCode>К-23</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="К-23б" group_id="23" available="true">
+    <offer id="К-23б" group_id="23" available="false">
       <name>0,5 л · Каллизия Голд</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/023_kalliziya-gold.jpg</picture>
@@ -1321,9 +1382,10 @@
       <vendorCode>К-23</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="К-23в" group_id="23" available="true">
+    <offer id="К-23в" group_id="23" available="false">
       <name>1 л · Каллизия Голд</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/023_kalliziya-gold.jpg</picture>
@@ -1342,9 +1404,10 @@
       <vendorCode>К-23</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="К-23г" group_id="23" available="true">
+    <offer id="К-23г" group_id="23" available="false">
       <name>Кашпо 3 л · Каллизия Голд</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/023_kalliziya-gold.jpg</picture>
@@ -1366,6 +1429,7 @@
     <offer id="Т-24а" group_id="24" available="true">
       <name>0,2 л · Традесканция Зебрина</name>
       <price>100</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/024_tradeskantsiya-zebrina.jpg</picture>
@@ -1384,9 +1448,10 @@
       <vendorCode>Т-24</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Т-24б" group_id="24" available="true">
+    <offer id="Т-24б" group_id="24" available="false">
       <name>0,5 л · Традесканция Зебрина</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/024_tradeskantsiya-zebrina.jpg</picture>
@@ -1405,9 +1470,10 @@
       <vendorCode>Т-24</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Т-24в" group_id="24" available="true">
+    <offer id="Т-24в" group_id="24" available="false">
       <name>1 л · Традесканция Зебрина</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/024_tradeskantsiya-zebrina.jpg</picture>
@@ -1426,9 +1492,10 @@
       <vendorCode>Т-24</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Т-24г" group_id="24" available="true">
+    <offer id="Т-24г" group_id="24" available="false">
       <name>Кашпо 3 л · Традесканция Зебрина</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/024_tradeskantsiya-zebrina.jpg</picture>
@@ -1450,6 +1517,7 @@
     <offer id="Т-25а" group_id="25" available="true">
       <name>0,2 л · Традесканция Пинк Хилл</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/025_tradeskantsiya-rozovyy-kholm.jpg</picture>
@@ -1467,9 +1535,10 @@
       <vendorCode>Т-25</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Т-25б" group_id="25" available="true">
+    <offer id="Т-25б" group_id="25" available="false">
       <name>0,5 л · Традесканция Пинк Хилл</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/025_tradeskantsiya-rozovyy-kholm.jpg</picture>
@@ -1487,9 +1556,10 @@
       <vendorCode>Т-25</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Т-25в" group_id="25" available="true">
+    <offer id="Т-25в" group_id="25" available="false">
       <name>1 л · Традесканция Пинк Хилл</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/025_tradeskantsiya-rozovyy-kholm.jpg</picture>
@@ -1507,9 +1577,10 @@
       <vendorCode>Т-25</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Т-25г" group_id="25" available="true">
+    <offer id="Т-25г" group_id="25" available="false">
       <name>Кашпо 3 л · Традесканция Пинк Хилл</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/025_tradeskantsiya-rozovyy-kholm.jpg</picture>
@@ -1530,6 +1601,7 @@
     <offer id="К-26а" group_id="26" available="true">
       <name>0,2 л · Каллизия «Крибо»</name>
       <price>100</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/026_kalliziya-kribo.jpg</picture>
@@ -1548,9 +1620,10 @@
       <vendorCode>К-26</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="К-26б" group_id="26" available="true">
+    <offer id="К-26б" group_id="26" available="false">
       <name>0,5 л · Каллизия «Крибо»</name>
       <price>170</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/026_kalliziya-kribo.jpg</picture>
@@ -1569,9 +1642,10 @@
       <vendorCode>К-26</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="К-26в" group_id="26" available="true">
+    <offer id="К-26в" group_id="26" available="false">
       <name>1 л · Каллизия «Крибо»</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/026_kalliziya-kribo.jpg</picture>
@@ -1590,9 +1664,10 @@
       <vendorCode>К-26</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="К-26г" group_id="26" available="true">
+    <offer id="К-26г" group_id="26" available="false">
       <name>Кашпо 3 л · Каллизия «Крибо»</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>11</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/026_kalliziya-kribo.jpg</picture>
@@ -1614,6 +1689,7 @@
     <offer id="№27а" group_id="27" available="true">
       <name>0,2 л · Бегония серебристая</name>
       <price>100</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/027_begoniya-albopicta.jpg</picture>
@@ -1632,9 +1708,10 @@
       <vendorCode>№27</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№27б" group_id="27" available="true">
+    <offer id="№27б" group_id="27" available="false">
       <name>0,5 л · Бегония серебристая</name>
       <price>180</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/027_begoniya-albopicta.jpg</picture>
@@ -1653,9 +1730,10 @@
       <vendorCode>№27</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№27в" group_id="27" available="true">
+    <offer id="№27в" group_id="27" available="false">
       <name>1 л · Бегония серебристая</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/027_begoniya-albopicta.jpg</picture>
@@ -1677,6 +1755,7 @@
     <offer id="№29а" group_id="29" available="true">
       <name>0,2 л · Стрептокарпус Salsa</name>
       <price>200</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>23</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/029_streptokarpus-salsa.jpg</picture>
@@ -1697,6 +1776,7 @@
     <offer id="№30б" group_id="30" available="true">
       <name>0,5 л · Крассула Pellucida Rubra Variegata</name>
       <price>200</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>19</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/030_krassula-pellucida.jpg</picture>
@@ -1715,9 +1795,10 @@
       <vendorCode>№30</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№30г" group_id="30" available="true">
+    <offer id="№30г" group_id="30" available="false">
       <name>Кашпо 3 л · Крассула Pellucida Rubra Variegata</name>
       <price>550</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>19</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/030_krassula-pellucida.jpg</picture>
@@ -1739,6 +1820,7 @@
     <offer id="№31б" group_id="31" available="true">
       <name>0,5 л · Фикус Бенджамина зелёный</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>24</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/031_fikus-zelenyy.jpg</picture>
@@ -1761,6 +1843,7 @@
     <offer id="№31г" group_id="31" available="true">
       <name>3 л · Фикус Бенджамина зелёный</name>
       <price>300</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>24</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/031_fikus-zelenyy.jpg</picture>
@@ -1783,6 +1866,7 @@
     <offer id="№32б" group_id="32" available="true">
       <name>0,5 л · Фикус Бенджамина вариегатный</name>
       <price>170</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>24</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/032_fikus-pestryy.jpg</picture>
@@ -1805,6 +1889,7 @@
     <offer id="№32г" group_id="32" available="true">
       <name>3 л · Фикус Бенджамина вариегатный</name>
       <price>400</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>24</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/032_fikus-pestryy.jpg</picture>
@@ -1827,6 +1912,7 @@
     <offer id="ф-8а" group_id="33" available="true">
       <name>0,2 л · Фуксия Celia Smedley</name>
       <price>120</price>
+      <count>4</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/033_fuksiya-marinka.jpg</picture>
@@ -1848,6 +1934,7 @@
     <offer id="ф-8б" group_id="33" available="true">
       <name>0,5 л · Фуксия Celia Smedley</name>
       <price>200</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/033_fuksiya-marinka.jpg</picture>
@@ -1866,9 +1953,10 @@
       <vendorCode>ф-8</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="ф-8в" group_id="33" available="true">
+    <offer id="ф-8в" group_id="33" available="false">
       <name>1 л · Фуксия Celia Smedley</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/033_fuksiya-marinka.jpg</picture>
@@ -1890,6 +1978,7 @@
     <offer id="ф-8г" group_id="33" available="true">
       <name>Кашпо 5 л · Фуксия Celia Smedley</name>
       <price>650</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/033_fuksiya-marinka.jpg</picture>
@@ -1911,6 +2000,7 @@
     <offer id="ф-1а" group_id="34" available="true">
       <name>0,2 л · Фуксия Jaap Westendorp</name>
       <price>120</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/034_fuksiya-gillian-anthea.jpg</picture>
@@ -1932,6 +2022,7 @@
     <offer id="ф-1б" group_id="34" available="true">
       <name>0,5 л · Фуксия Jaap Westendorp</name>
       <price>200</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/034_fuksiya-gillian-anthea.jpg</picture>
@@ -1950,9 +2041,10 @@
       <vendorCode>ф-1</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="ф-1в" group_id="34" available="true">
+    <offer id="ф-1в" group_id="34" available="false">
       <name>1 л · Фуксия Jaap Westendorp</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/034_fuksiya-gillian-anthea.jpg</picture>
@@ -1974,6 +2066,7 @@
     <offer id="ф-1г" group_id="34" available="true">
       <name>Кашпо 5 л · Фуксия Jaap Westendorp</name>
       <price>650</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/034_fuksiya-gillian-anthea.jpg</picture>
@@ -1995,6 +2088,7 @@
     <offer id="ф-2а" group_id="35" available="true">
       <name>0,2 л · Фуксия Маринка</name>
       <price>120</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/035_fuksiya-seventh-heaven.jpg</picture>
@@ -2017,6 +2111,7 @@
     <offer id="ф-2б" group_id="35" available="true">
       <name>0,5 л · Фуксия Маринка</name>
       <price>200</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/035_fuksiya-seventh-heaven.jpg</picture>
@@ -2036,9 +2131,10 @@
       <vendorCode>ф-2</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="ф-2в" group_id="35" available="true">
+    <offer id="ф-2в" group_id="35" available="false">
       <name>1 л · Фуксия Маринка</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/035_fuksiya-seventh-heaven.jpg</picture>
@@ -2061,6 +2157,7 @@
     <offer id="ф-2г" group_id="35" available="true">
       <name>Кашпо 5 л · Фуксия Маринка</name>
       <price>650</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/035_fuksiya-seventh-heaven.jpg</picture>
@@ -2083,6 +2180,7 @@
     <offer id="ф-10а" group_id="36" available="true">
       <name>0,2 л · Фуксия кустовая Gillian Anthea</name>
       <price>120</price>
+      <count>8</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/036_fuksiya-president-george-bartlett.jpg</picture>
@@ -2105,6 +2203,7 @@
     <offer id="ф-10б" group_id="36" available="true">
       <name>0,5 л · Фуксия кустовая Gillian Anthea</name>
       <price>200</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/036_fuksiya-president-george-bartlett.jpg</picture>
@@ -2124,9 +2223,10 @@
       <vendorCode>ф-10</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="ф-10в" group_id="36" available="true">
+    <offer id="ф-10в" group_id="36" available="false">
       <name>1 л · Фуксия кустовая Gillian Anthea</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/036_fuksiya-president-george-bartlett.jpg</picture>
@@ -2149,6 +2249,7 @@
     <offer id="ф-10г" group_id="36" available="true">
       <name>Кашпо 5 л · Фуксия кустовая Gillian Anthea</name>
       <price>650</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>12</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/036_fuksiya-president-george-bartlett.jpg</picture>
@@ -2171,6 +2272,7 @@
     <offer id="52б" group_id="52" available="true">
       <name>0,5 л · Плектрантус «Маринка»</name>
       <price>220</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>21</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/052_plektrantus-madagascariensis.jpg</picture>
@@ -2191,6 +2293,7 @@
     <offer id="№54а" group_id="54" available="true">
       <name>0,2 л · Пеларгония «Ю-Енка»</name>
       <price>150</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>8</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/054_pelargoniya-yu-enka.jpg</picture>
@@ -2209,9 +2312,10 @@
       <vendorCode>№54</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№54б" group_id="54" available="true">
+    <offer id="№54б" group_id="54" available="false">
       <name>0,5 л · Пеларгония «Ю-Енка»</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>8</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/054_pelargoniya-yu-enka.jpg</picture>
@@ -2233,6 +2337,7 @@
     <offer id="Ко-13а" group_id="55" available="true">
       <name>0,2 л · Колеус резной бордово-зелёный</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/055_koleus-blyume-rouz-dragon.jpg</picture>
@@ -2251,9 +2356,10 @@
       <vendorCode>Ко-13</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-13б" group_id="55" available="true">
+    <offer id="Ко-13б" group_id="55" available="false">
       <name>0,5 л · Колеус резной бордово-зелёный</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/055_koleus-blyume-rouz-dragon.jpg</picture>
@@ -2272,9 +2378,10 @@
       <vendorCode>Ко-13</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-13в" group_id="55" available="true">
+    <offer id="Ко-13в" group_id="55" available="false">
       <name>1 л · Колеус резной бордово-зелёный</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/055_koleus-blyume-rouz-dragon.jpg</picture>
@@ -2296,6 +2403,7 @@
     <offer id="№56а" group_id="56" available="true">
       <name>0,2 л · Альтернантера Amoena</name>
       <price>100</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>15</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/056_alternantera-amoena.jpg</picture>
@@ -2313,9 +2421,10 @@
       <vendorCode>№56</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№56б" group_id="56" available="true">
+    <offer id="№56б" group_id="56" available="false">
       <name>0,5 л · Альтернантера Amoena</name>
       <price>150</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>15</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/056_alternantera-amoena.jpg</picture>
@@ -2333,9 +2442,10 @@
       <vendorCode>№56</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№56в" group_id="56" available="true">
+    <offer id="№56в" group_id="56" available="false">
       <name>1 л · Альтернантера Amoena</name>
       <price>300</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>15</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/056_alternantera-amoena.jpg</picture>
@@ -2356,6 +2466,7 @@
     <offer id="Гв-3а" group_id="58" available="true">
       <name>0,2 л · Гвоздика Memories</name>
       <price>120</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/058_gvozdika-memories.jpg</picture>
@@ -2374,9 +2485,10 @@
       <vendorCode>Гв-3</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Гв-3б" group_id="58" available="true">
+    <offer id="Гв-3б" group_id="58" available="false">
       <name>0,5 л · Гвоздика Memories</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/058_gvozdika-memories.jpg</picture>
@@ -2395,9 +2507,10 @@
       <vendorCode>Гв-3</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Гв-3г" group_id="58" available="true">
+    <offer id="Гв-3г" group_id="58" available="false">
       <name>Кашпо 3 л · Гвоздика Memories</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>17</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/058_gvozdika-memories.jpg</picture>
@@ -2416,9 +2529,10 @@
       <vendorCode>Гв-3</vendorCode>
       <param name="Объём горшка">Кашпо (3 л)</param>
     </offer>
-    <offer id="1пл-а" group_id="61" available="true">
+    <offer id="1пл-а" group_id="61" available="false">
       <name>0,2 л · Плектрантус Эртендаля «Лайм Лайт»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>21</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/061_plektrantus-izi-gold.jpg</picture>
@@ -2440,6 +2554,7 @@
     <offer id="1пл-б" group_id="61" available="true">
       <name>0,5 л · Плектрантус Эртендаля «Лайм Лайт»</name>
       <price>200</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>21</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/061_plektrantus-izi-gold.jpg</picture>
@@ -2458,9 +2573,10 @@
       <vendorCode>1пл</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="1пл-в" group_id="61" available="true">
+    <offer id="1пл-в" group_id="61" available="false">
       <name>1 л · Плектрантус Эртендаля «Лайм Лайт»</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>21</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/061_plektrantus-izi-gold.jpg</picture>
@@ -2482,6 +2598,7 @@
     <offer id="№62а" group_id="62" available="true">
       <name>0,2 л · Седум ложный «Триколор»</name>
       <price>80</price>
+      <count>1</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/062_sedum-trikolor.jpg</picture>
@@ -2501,9 +2618,10 @@
       <vendorCode>№62</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№62б" group_id="62" available="true">
+    <offer id="№62б" group_id="62" available="false">
       <name>0,5 л · Седум ложный «Триколор»</name>
       <price>150</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/062_sedum-trikolor.jpg</picture>
@@ -2526,6 +2644,7 @@
     <offer id="64а" group_id="64" available="true">
       <name>0,2 л · Седум ложный «Вуду»</name>
       <price>130</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/064_temnaya-listva-0250.jpg</picture>
@@ -2544,9 +2663,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="64б" group_id="64" available="true">
+    <offer id="64б" group_id="64" available="false">
       <name>0,5 л · Седум ложный «Вуду»</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/064_temnaya-listva-0250.jpg</picture>
@@ -2565,9 +2685,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="64г" group_id="64" available="true">
+    <offer id="64г" group_id="64" available="false">
       <name>Кашпо 3 л · Седум ложный «Вуду»</name>
       <price>600</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>22</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/064_temnaya-listva-0250.jpg</picture>
@@ -2589,6 +2710,7 @@
     <offer id="Ко-12а" group_id="65" available="true">
       <name>0,2 л · Колеус Thriller</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/065_koleus-thriller.jpg</picture>
@@ -2608,9 +2730,10 @@
       <vendorCode>Ко-12</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-12б" group_id="65" available="true">
+    <offer id="Ко-12б" group_id="65" available="false">
       <name>0,5 л · Колеус Thriller</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/065_koleus-thriller.jpg</picture>
@@ -2630,9 +2753,10 @@
       <vendorCode>Ко-12</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-12в" group_id="65" available="true">
+    <offer id="Ко-12в" group_id="65" available="false">
       <name>1 л · Колеус Thriller</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/065_koleus-thriller.jpg</picture>
@@ -2655,6 +2779,7 @@
     <offer id="№89а" group_id="70" available="true">
       <name>0,2 л · Алиссум Snow Princess</name>
       <price>120</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/070_alissum-snow-princess.jpg</picture>
@@ -2674,9 +2799,10 @@
       <vendorCode>№89</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№89б" group_id="70" available="true">
+    <offer id="№89б" group_id="70" available="false">
       <name>0,5 л · Алиссум Snow Princess</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/070_alissum-snow-princess.jpg</picture>
@@ -2696,9 +2822,10 @@
       <vendorCode>№89</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№89в" group_id="70" available="true">
+    <offer id="№89в" group_id="70" available="false">
       <name>1 л · Алиссум Snow Princess</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/070_alissum-snow-princess.jpg</picture>
@@ -2718,9 +2845,10 @@
       <vendorCode>№89</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№89г" group_id="70" available="true">
+    <offer id="№89г" group_id="70" available="false">
       <name>Кашпо 3 л · Алиссум Snow Princess</name>
       <price>650</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/070_alissum-snow-princess.jpg</picture>
@@ -2743,6 +2871,7 @@
     <offer id="г-22а" group_id="71" available="true">
       <name>0,2 л · Георгин Hypnotica Lemon Swirl</name>
       <price>130</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/071_georgin-g-22.jpg</picture>
@@ -2763,9 +2892,10 @@
       <vendorCode>г-22</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="г-22б" group_id="71" available="true">
+    <offer id="г-22б" group_id="71" available="false">
       <name>0,5 л · Георгин Hypnotica Lemon Swirl</name>
       <price>230</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/071_georgin-g-22.jpg</picture>
@@ -2786,9 +2916,10 @@
       <vendorCode>г-22</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="г-22в" group_id="71" available="true">
+    <offer id="г-22в" group_id="71" available="false">
       <name>1 л · Георгин Hypnotica Lemon Swirl</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/071_georgin-g-22.jpg</picture>
@@ -2809,9 +2940,10 @@
       <vendorCode>г-22</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="г-22г" group_id="71" available="true">
+    <offer id="г-22г" group_id="71" available="false">
       <name>Кашпо 5 л · Георгин Hypnotica Lemon Swirl</name>
       <price>600</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/071_georgin-g-22.jpg</picture>
@@ -2835,6 +2967,7 @@
     <offer id="г-21а" group_id="72" available="true">
       <name>0,2 л · Георгин Далина Макси «Кадена»</name>
       <price>130</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/072_georgin-g-21.jpg</picture>
@@ -2854,9 +2987,10 @@
       <vendorCode>г-21</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="г-21б" group_id="72" available="true">
+    <offer id="г-21б" group_id="72" available="false">
       <name>0,5 л · Георгин Далина Макси «Кадена»</name>
       <price>230</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/072_georgin-g-21.jpg</picture>
@@ -2876,9 +3010,10 @@
       <vendorCode>г-21</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="г-21в" group_id="72" available="true">
+    <offer id="г-21в" group_id="72" available="false">
       <name>1 л · Георгин Далина Макси «Кадена»</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/072_georgin-g-21.jpg</picture>
@@ -2898,9 +3033,10 @@
       <vendorCode>г-21</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="г-21г" group_id="72" available="true">
+    <offer id="г-21г" group_id="72" available="false">
       <name>Кашпо 5 л · Георгин Далина Макси «Кадена»</name>
       <price>600</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/072_georgin-g-21.jpg</picture>
@@ -2923,6 +3059,7 @@
     <offer id="Ко-65а" group_id="74" available="true">
       <name>0,2 л · Колеус крупнолистный лаймово-жёлтый</name>
       <price>100</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/074_koleus-ko-65.jpg</picture>
@@ -2941,9 +3078,10 @@
       <vendorCode>Ко-65</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-65б" group_id="74" available="true">
+    <offer id="Ко-65б" group_id="74" available="false">
       <name>0,5 л · Колеус крупнолистный лаймово-жёлтый</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/074_koleus-ko-65.jpg</picture>
@@ -2962,9 +3100,10 @@
       <vendorCode>Ко-65</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-65в" group_id="74" available="true">
+    <offer id="Ко-65в" group_id="74" available="false">
       <name>1 л · Колеус крупнолистный лаймово-жёлтый</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/074_koleus-ko-65.jpg</picture>
@@ -2986,6 +3125,7 @@
     <offer id="г-1а" group_id="75" available="true">
       <name>0,2 л · Георгин Tabasco XXL</name>
       <price>130</price>
+      <count>7</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/075_georgin-oranzhevyy.jpg</picture>
@@ -3005,9 +3145,10 @@
       <vendorCode>г-1</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="г-1б" group_id="75" available="true">
+    <offer id="г-1б" group_id="75" available="false">
       <name>0,5 л · Георгин Tabasco XXL</name>
       <price>230</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/075_georgin-oranzhevyy.jpg</picture>
@@ -3027,9 +3168,10 @@
       <vendorCode>г-1</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="г-1в" group_id="75" available="true">
+    <offer id="г-1в" group_id="75" available="false">
       <name>1 л · Георгин Tabasco XXL</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>3</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/075_georgin-oranzhevyy.jpg</picture>
@@ -3052,6 +3194,7 @@
     <offer id="79а" group_id="79" available="true">
       <name>0,2 л · Петуния Vista Bubblegum</name>
       <price>120</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>9</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/079_petuniya-vista-bubblegum.jpg</picture>
@@ -3070,9 +3213,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="79б" group_id="79" available="true">
+    <offer id="79б" group_id="79" available="false">
       <name>0,5 л · Петуния Vista Bubblegum</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>9</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/079_petuniya-vista-bubblegum.jpg</picture>
@@ -3091,9 +3235,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="79в" group_id="79" available="true">
+    <offer id="79в" group_id="79" available="false">
       <name>1 л · Петуния Vista Bubblegum</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>9</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/079_petuniya-vista-bubblegum.jpg</picture>
@@ -3112,9 +3257,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="79г" group_id="79" available="true">
+    <offer id="79г" group_id="79" available="false">
       <name>Кашпо 5 л · Петуния Vista Bubblegum</name>
       <price>750</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>9</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/079_petuniya-vista-bubblegum.jpg</picture>
@@ -3136,6 +3282,7 @@
     <offer id="Ко-9а" group_id="81" available="true">
       <name>0,2 л · Колеус «Аватар»</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/081_koleus-avatar.jpg</picture>
@@ -3154,9 +3301,10 @@
       <vendorCode>Ко-9</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-9б" group_id="81" available="true">
+    <offer id="Ко-9б" group_id="81" available="false">
       <name>0,5 л · Колеус «Аватар»</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/081_koleus-avatar.jpg</picture>
@@ -3175,9 +3323,10 @@
       <vendorCode>Ко-9</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-9в" group_id="81" available="true">
+    <offer id="Ко-9в" group_id="81" available="false">
       <name>1 л · Колеус «Аватар»</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/081_koleus-avatar.jpg</picture>
@@ -3199,6 +3348,7 @@
     <offer id="Ко-16а" group_id="83" available="true">
       <name>0,2 л · Колеус ажурный мелколистный</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/083_koleus-azhurnyy.jpg</picture>
@@ -3218,9 +3368,10 @@
       <vendorCode>Ко-16</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-16б" group_id="83" available="true">
+    <offer id="Ко-16б" group_id="83" available="false">
       <name>0,5 л · Колеус ажурный мелколистный</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/083_koleus-azhurnyy.jpg</picture>
@@ -3240,9 +3391,10 @@
       <vendorCode>Ко-16</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-16в" group_id="83" available="true">
+    <offer id="Ко-16в" group_id="83" available="false">
       <name>1 л · Колеус ажурный мелколистный</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/083_koleus-azhurnyy.jpg</picture>
@@ -3265,6 +3417,7 @@
     <offer id="Ко-25а" group_id="84" available="true">
       <name>0,2 л · Колеус «Вишня в шоколаде»</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/084_koleus-vishnya-v-shokolade.jpg</picture>
@@ -3284,9 +3437,10 @@
       <vendorCode>Ко-25</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-25б" group_id="84" available="true">
+    <offer id="Ко-25б" group_id="84" available="false">
       <name>0,5 л · Колеус «Вишня в шоколаде»</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/084_koleus-vishnya-v-shokolade.jpg</picture>
@@ -3306,9 +3460,10 @@
       <vendorCode>Ко-25</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-25в" group_id="84" available="true">
+    <offer id="Ко-25в" group_id="84" available="false">
       <name>1 л · Колеус «Вишня в шоколаде»</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/084_koleus-vishnya-v-shokolade.jpg</picture>
@@ -3331,6 +3486,7 @@
     <offer id="86а" group_id="86" available="true">
       <name>0,2 л · Колеус Kingswood Torch</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/086_koleus-kingswood-torch.jpg</picture>
@@ -3349,9 +3505,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="86б" group_id="86" available="true">
+    <offer id="86б" group_id="86" available="false">
       <name>0,5 л · Колеус Kingswood Torch</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/086_koleus-kingswood-torch.jpg</picture>
@@ -3370,9 +3527,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="86в" group_id="86" available="true">
+    <offer id="86в" group_id="86" available="false">
       <name>1 л · Колеус Kingswood Torch</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/086_koleus-kingswood-torch.jpg</picture>
@@ -3391,9 +3549,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Ко-5а" group_id="87" available="true">
+    <offer id="Ко-5а" group_id="87" available="false">
       <name>0,2 л · Колеус Chocolate Mint</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/087_koleus-chocolate-mint.jpg</picture>
@@ -3413,9 +3572,10 @@
       <vendorCode>Ко-5</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-5б" group_id="87" available="true">
+    <offer id="Ко-5б" group_id="87" available="false">
       <name>0,5 л · Колеус Chocolate Mint</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/087_koleus-chocolate-mint.jpg</picture>
@@ -3435,9 +3595,10 @@
       <vendorCode>Ко-5</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-5в" group_id="87" available="true">
+    <offer id="Ко-5в" group_id="87" available="false">
       <name>1 л · Колеус Chocolate Mint</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/087_koleus-chocolate-mint.jpg</picture>
@@ -3460,6 +3621,7 @@
     <offer id="Ко-10а" group_id="88" available="true">
       <name>0,2 л · Колеус Coleosaurus</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/088_koleus-coleosaurus.jpg</picture>
@@ -3478,9 +3640,10 @@
       <vendorCode>Ко-10</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-10б" group_id="88" available="true">
+    <offer id="Ко-10б" group_id="88" available="false">
       <name>0,5 л · Колеус Coleosaurus</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/088_koleus-coleosaurus.jpg</picture>
@@ -3499,9 +3662,10 @@
       <vendorCode>Ко-10</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-10в" group_id="88" available="true">
+    <offer id="Ко-10в" group_id="88" available="false">
       <name>1 л · Колеус Coleosaurus</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/088_koleus-coleosaurus.jpg</picture>
@@ -3523,6 +3687,7 @@
     <offer id="Ко-15а" group_id="89" available="true">
       <name>0,2 л · Колеус Color Pride</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/089_koleus-color-pride.jpg</picture>
@@ -3542,9 +3707,10 @@
       <vendorCode>Ко-15</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-15б" group_id="89" available="true">
+    <offer id="Ко-15б" group_id="89" available="false">
       <name>0,5 л · Колеус Color Pride</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/089_koleus-color-pride.jpg</picture>
@@ -3564,9 +3730,10 @@
       <vendorCode>Ко-15</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-15в" group_id="89" available="true">
+    <offer id="Ко-15в" group_id="89" available="false">
       <name>1 л · Колеус Color Pride</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/089_koleus-color-pride.jpg</picture>
@@ -3589,6 +3756,7 @@
     <offer id="Ко-1а" group_id="90" available="true">
       <name>0,2 л · Колеус Crimson Gold</name>
       <price>100</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/090_koleus-crimson-gold.jpg</picture>
@@ -3608,9 +3776,10 @@
       <vendorCode>Ко-1</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-1б" group_id="90" available="true">
+    <offer id="Ко-1б" group_id="90" available="false">
       <name>0,5 л · Колеус Crimson Gold</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/090_koleus-crimson-gold.jpg</picture>
@@ -3630,9 +3799,10 @@
       <vendorCode>Ко-1</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-1в" group_id="90" available="true">
+    <offer id="Ко-1в" group_id="90" available="false">
       <name>1 л · Колеус Crimson Gold</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/090_koleus-crimson-gold.jpg</picture>
@@ -3655,6 +3825,7 @@
     <offer id="Ко-18а" group_id="91" available="true">
       <name>0,2 л · Колеус Electric Lime</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/091_koleus-electric-lime.jpg</picture>
@@ -3674,9 +3845,10 @@
       <vendorCode>Ко-18</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-18б" group_id="91" available="true">
+    <offer id="Ко-18б" group_id="91" available="false">
       <name>0,5 л · Колеус Electric Lime</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/091_koleus-electric-lime.jpg</picture>
@@ -3696,9 +3868,10 @@
       <vendorCode>Ко-18</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-18в" group_id="91" available="true">
+    <offer id="Ко-18в" group_id="91" available="false">
       <name>1 л · Колеус Electric Lime</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/091_koleus-electric-lime.jpg</picture>
@@ -3721,6 +3894,7 @@
     <offer id="Ко-26а" group_id="95" available="true">
       <name>0,2 л · Колеус Inky Fingers</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/095_koleus-inky-fingers.jpg</picture>
@@ -3740,9 +3914,10 @@
       <vendorCode>Ко-26</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-26б" group_id="95" available="true">
+    <offer id="Ко-26б" group_id="95" available="false">
       <name>0,5 л · Колеус Inky Fingers</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/095_koleus-inky-fingers.jpg</picture>
@@ -3762,9 +3937,10 @@
       <vendorCode>Ко-26</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-26в" group_id="95" available="true">
+    <offer id="Ко-26в" group_id="95" available="false">
       <name>1 л · Колеус Inky Fingers</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/095_koleus-inky-fingers.jpg</picture>
@@ -3787,6 +3963,7 @@
     <offer id="Ко-27а" group_id="96" available="true">
       <name>0,2 л · Колеус Kong Rose</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/096_koleus-kong-rose.jpg</picture>
@@ -3806,9 +3983,10 @@
       <vendorCode>Ко-27</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-27б" group_id="96" available="true">
+    <offer id="Ко-27б" group_id="96" available="false">
       <name>0,5 л · Колеус Kong Rose</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/096_koleus-kong-rose.jpg</picture>
@@ -3828,9 +4006,10 @@
       <vendorCode>Ко-27</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-27в" group_id="96" available="true">
+    <offer id="Ко-27в" group_id="96" available="false">
       <name>1 л · Колеус Kong Rose</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/096_koleus-kong-rose.jpg</picture>
@@ -3853,6 +4032,7 @@
     <offer id="Ко-28а" group_id="97" available="true">
       <name>0,2 л · Колеус Mardi Gras</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/097_koleus-mardi-gras.jpg</picture>
@@ -3872,9 +4052,10 @@
       <vendorCode>Ко-28</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-28б" group_id="97" available="true">
+    <offer id="Ко-28б" group_id="97" available="false">
       <name>0,5 л · Колеус Mardi Gras</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/097_koleus-mardi-gras.jpg</picture>
@@ -3894,9 +4075,10 @@
       <vendorCode>Ко-28</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-28в" group_id="97" available="true">
+    <offer id="Ко-28в" group_id="97" available="false">
       <name>1 л · Колеус Mardi Gras</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/097_koleus-mardi-gras.jpg</picture>
@@ -3919,6 +4101,7 @@
     <offer id="Ко-29а" group_id="98" available="true">
       <name>0,2 л · Колеус Peter's Wonder</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/098_koleus-peters-wonder.jpg</picture>
@@ -3938,9 +4121,10 @@
       <vendorCode>Ко-29</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-29б" group_id="98" available="true">
+    <offer id="Ко-29б" group_id="98" available="false">
       <name>0,5 л · Колеус Peter's Wonder</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/098_koleus-peters-wonder.jpg</picture>
@@ -3960,9 +4144,10 @@
       <vendorCode>Ко-29</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-29в" group_id="98" available="true">
+    <offer id="Ко-29в" group_id="98" available="false">
       <name>1 л · Колеус Peter's Wonder</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/098_koleus-peters-wonder.jpg</picture>
@@ -3985,6 +4170,7 @@
     <offer id="Ко-30а" group_id="99" available="true">
       <name>0,2 л · Колеус Premium Sun Pineapple Surprise</name>
       <price>100</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/099_koleus-pineapple-surprise.jpg</picture>
@@ -4004,9 +4190,10 @@
       <vendorCode>Ко-30</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-30б" group_id="99" available="true">
+    <offer id="Ко-30б" group_id="99" available="false">
       <name>0,5 л · Колеус Premium Sun Pineapple Surprise</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/099_koleus-pineapple-surprise.jpg</picture>
@@ -4026,9 +4213,10 @@
       <vendorCode>Ко-30</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-30в" group_id="99" available="true">
+    <offer id="Ко-30в" group_id="99" available="false">
       <name>1 л · Колеус Premium Sun Pineapple Surprise</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/099_koleus-pineapple-surprise.jpg</picture>
@@ -4051,6 +4239,7 @@
     <offer id="Ко-32а" group_id="105" available="true">
       <name>0,2 л · Колеус Wizard Coral Sunrise</name>
       <price>100</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/105_koleus-wizard-coral.jpg</picture>
@@ -4070,9 +4259,10 @@
       <vendorCode>Ко-32</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-32б" group_id="105" available="true">
+    <offer id="Ко-32б" group_id="105" available="false">
       <name>0,5 л · Колеус Wizard Coral Sunrise</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/105_koleus-wizard-coral.jpg</picture>
@@ -4092,9 +4282,10 @@
       <vendorCode>Ко-32</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-32в" group_id="105" available="true">
+    <offer id="Ко-32в" group_id="105" available="false">
       <name>1 л · Колеус Wizard Coral Sunrise</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/105_koleus-wizard-coral.jpg</picture>
@@ -4117,6 +4308,7 @@
     <offer id="Ко-33а" group_id="106" available="true">
       <name>0,2 л · Колеус Wizard Sunset</name>
       <price>100</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/106_koleus-wizard-sunset.jpg</picture>
@@ -4136,9 +4328,10 @@
       <vendorCode>Ко-33</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-33б" group_id="106" available="true">
+    <offer id="Ко-33б" group_id="106" available="false">
       <name>0,5 л · Колеус Wizard Sunset</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/106_koleus-wizard-sunset.jpg</picture>
@@ -4158,9 +4351,10 @@
       <vendorCode>Ко-33</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-33в" group_id="106" available="true">
+    <offer id="Ко-33в" group_id="106" available="false">
       <name>1 л · Колеус Wizard Sunset</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/106_koleus-wizard-sunset.jpg</picture>
@@ -4183,6 +4377,7 @@
     <offer id="Ко-2а" group_id="107" available="true">
       <name>0,2 л · Колеус China Rose</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/107_koleus-perilla-china-rose.jpg</picture>
@@ -4202,9 +4397,10 @@
       <vendorCode>Ко-2</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Ко-2б" group_id="107" available="true">
+    <offer id="Ко-2б" group_id="107" available="false">
       <name>0,5 л · Колеус China Rose</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/107_koleus-perilla-china-rose.jpg</picture>
@@ -4224,9 +4420,10 @@
       <vendorCode>Ко-2</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Ко-2в" group_id="107" available="true">
+    <offer id="Ко-2в" group_id="107" available="false">
       <name>1 л · Колеус China Rose</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/107_koleus-perilla-china-rose.jpg</picture>
@@ -4249,6 +4446,7 @@
     <offer id="Бл-119а" group_id="124" available="true">
       <name>0,2 л · Бегония Беллекония Salmon</name>
       <price>150</price>
+      <count>20</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/124_begoniya-bellekoniya-salmon.jpg</picture>
@@ -4267,9 +4465,10 @@
       <vendorCode>Бл-119</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="Бл-119б" group_id="124" available="true">
+    <offer id="Бл-119б" group_id="124" available="false">
       <name>0,5 л · Бегония Беллекония Salmon</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/124_begoniya-bellekoniya-salmon.jpg</picture>
@@ -4288,9 +4487,10 @@
       <vendorCode>Бл-119</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="Бл-119в" group_id="124" available="true">
+    <offer id="Бл-119в" group_id="124" available="false">
       <name>1 л · Бегония Беллекония Salmon</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/124_begoniya-bellekoniya-salmon.jpg</picture>
@@ -4309,9 +4509,10 @@
       <vendorCode>Бл-119</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="Бл-119г" group_id="124" available="true">
+    <offer id="Бл-119г" group_id="124" available="false">
       <name>Кашпо 5 л · Бегония Беллекония Salmon</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/124_begoniya-bellekoniya-salmon.jpg</picture>
@@ -4333,6 +4534,7 @@
     <offer id="№63а" group_id="125" available="true">
       <name>0,2 л · Бегония Nonstop Mocca Deep Orange</name>
       <price>150</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/125_begoniya-sweetspice-sunrise.jpg</picture>
@@ -4350,9 +4552,10 @@
       <vendorCode>№63</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№63б" group_id="125" available="true">
+    <offer id="№63б" group_id="125" available="false">
       <name>0,5 л · Бегония Nonstop Mocca Deep Orange</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/125_begoniya-sweetspice-sunrise.jpg</picture>
@@ -4370,9 +4573,10 @@
       <vendorCode>№63</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№63в" group_id="125" available="true">
+    <offer id="№63в" group_id="125" available="false">
       <name>1 л · Бегония Nonstop Mocca Deep Orange</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/125_begoniya-sweetspice-sunrise.jpg</picture>
@@ -4390,9 +4594,10 @@
       <vendorCode>№63</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№63г" group_id="125" available="true">
+    <offer id="№63г" group_id="125" available="false">
       <name>Кашпо 5 л · Бегония Nonstop Mocca Deep Orange</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/125_begoniya-sweetspice-sunrise.jpg</picture>
@@ -4413,6 +4618,7 @@
     <offer id="№113а" group_id="126" available="true">
       <name>0,2 л · Бегония боливийская Red</name>
       <price>150</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/126_begoniya-boliviyskaya-red.jpg</picture>
@@ -4430,9 +4636,10 @@
       <vendorCode>№113</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№113б" group_id="126" available="true">
+    <offer id="№113б" group_id="126" available="false">
       <name>0,5 л · Бегония боливийская Red</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/126_begoniya-boliviyskaya-red.jpg</picture>
@@ -4450,9 +4657,10 @@
       <vendorCode>№113</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№113в" group_id="126" available="true">
+    <offer id="№113в" group_id="126" available="false">
       <name>1 л · Бегония боливийская Red</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/126_begoniya-boliviyskaya-red.jpg</picture>
@@ -4470,9 +4678,10 @@
       <vendorCode>№113</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№113г" group_id="126" available="true">
+    <offer id="№113г" group_id="126" available="false">
       <name>Кашпо 5 л · Бегония боливийская Red</name>
       <price>800</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>2</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/126_begoniya-boliviyskaya-red.jpg</picture>
@@ -4493,6 +4702,7 @@
     <offer id="127а" group_id="127" available="true">
       <name>0,2 л · Колеус Ruffles Copper</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/127_koleus-ruffles-copper.jpg</picture>
@@ -4511,9 +4721,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="127б" group_id="127" available="true">
+    <offer id="127б" group_id="127" available="false">
       <name>0,5 л · Колеус Ruffles Copper</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/127_koleus-ruffles-copper.jpg</picture>
@@ -4532,9 +4743,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="127в" group_id="127" available="true">
+    <offer id="127в" group_id="127" available="false">
       <name>1 л · Колеус Ruffles Copper</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/127_koleus-ruffles-copper.jpg</picture>
@@ -4556,6 +4768,7 @@
     <offer id="128а" group_id="128" available="true">
       <name>0,2 л · Колеус «Хамелеон»</name>
       <price>100</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/128_koleus-hameleon.jpg</picture>
@@ -4573,9 +4786,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="128б" group_id="128" available="true">
+    <offer id="128б" group_id="128" available="false">
       <name>0,5 л · Колеус «Хамелеон»</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/128_koleus-hameleon.jpg</picture>
@@ -4593,9 +4807,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="128в" group_id="128" available="true">
+    <offer id="128в" group_id="128" available="false">
       <name>1 л · Колеус «Хамелеон»</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/128_koleus-hameleon.jpg</picture>
@@ -4616,6 +4831,7 @@
     <offer id="129а" group_id="129" available="true">
       <name>0,2 л · Колеус Religious Radish</name>
       <price>100</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/129_koleus-religious-radish.jpg</picture>
@@ -4634,9 +4850,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="129б" group_id="129" available="true">
+    <offer id="129б" group_id="129" available="false">
       <name>0,5 л · Колеус Religious Radish</name>
       <price>200</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/129_koleus-religious-radish.jpg</picture>
@@ -4655,9 +4872,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="129в" group_id="129" available="true">
+    <offer id="129в" group_id="129" available="false">
       <name>1 л · Колеус Religious Radish</name>
       <price>350</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>6</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/129_koleus-religious-radish.jpg</picture>
@@ -4679,6 +4897,7 @@
     <offer id="130" group_id="130" available="true">
       <name>Микрозелень редиса «Ред корал»</name>
       <price>150</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/130_mikrozelen-redis-red-koral.jpg</picture>
@@ -4694,6 +4913,7 @@
     <offer id="131" group_id="131" available="true">
       <name>Микрозелень кресс-салата</name>
       <price>150</price>
+      <count>4</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/131_mikrozelen-kress-salat.jpg</picture>
@@ -4709,6 +4929,7 @@
     <offer id="132" group_id="132" available="true">
       <name>Микрозелень гороха</name>
       <price>150</price>
+      <count>17</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/132_mikrozelen-goroh.jpg</picture>
@@ -4724,6 +4945,7 @@
     <offer id="133" group_id="133" available="true">
       <name>Микрозелень рукколы</name>
       <price>150</price>
+      <count>5</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/133_mikrozelen-rukkola.jpg</picture>
@@ -4739,6 +4961,7 @@
     <offer id="134" group_id="134" available="true">
       <name>Микрозелень брокколи</name>
       <price>150</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/134_mikrozelen-brokkoli.jpg</picture>
@@ -4754,6 +4977,7 @@
     <offer id="135" group_id="135" available="true">
       <name>Микрозелень базилика</name>
       <price>150</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/135_mikrozelen-bazilik.jpg</picture>
@@ -4769,6 +4993,7 @@
     <offer id="136" group_id="136" available="true">
       <name>Микрозелень подсолнечника</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/136_mikrozelen-podsolnechnik.jpg</picture>
@@ -4784,6 +5009,7 @@
     <offer id="137" group_id="137" available="true">
       <name>Микрозелень красного клевера</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/137_mikrozelen-klever.jpg</picture>
@@ -4799,6 +5025,7 @@
     <offer id="138" group_id="138" available="true">
       <name>Микрозелень рыжика</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/138_mikrozelen-ryzhik.jpg</picture>
@@ -4814,6 +5041,7 @@
     <offer id="139" group_id="139" available="true">
       <name>Микрозелень расторопши</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/139_mikrozelen-rastoropsha.jpg</picture>
@@ -4829,6 +5057,7 @@
     <offer id="140" group_id="140" available="true">
       <name>Микрозелень кинзы</name>
       <price>150</price>
+      <count>2</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/140_mikrozelen-kinza.jpg</picture>
@@ -4844,6 +5073,7 @@
     <offer id="141" group_id="141" available="true">
       <name>Трава для домашних питомцев</name>
       <price>100</price>
+      <count>3</count>
       <currencyId>RUB</currencyId>
       <categoryId>7</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/141_trava-dlya-zhivotnyh.jpg</picture>
@@ -4860,6 +5090,7 @@
     <offer id="№103а" group_id="142" available="true">
       <name>0,2 л · Алиссум Stream Deep Lavender</name>
       <price>120</price>
+      <count>6</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/142_alissum-stream-deep-lavender.jpg</picture>
@@ -4879,9 +5110,10 @@
       <vendorCode>№103</vendorCode>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="№103б" group_id="142" available="true">
+    <offer id="№103б" group_id="142" available="false">
       <name>0,5 л · Алиссум Stream Deep Lavender</name>
       <price>250</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/142_alissum-stream-deep-lavender.jpg</picture>
@@ -4901,9 +5133,10 @@
       <vendorCode>№103</vendorCode>
       <param name="Объём горшка">0,5 л</param>
     </offer>
-    <offer id="№103в" group_id="142" available="true">
+    <offer id="№103в" group_id="142" available="false">
       <name>1 л · Алиссум Stream Deep Lavender</name>
       <price>450</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/142_alissum-stream-deep-lavender.jpg</picture>
@@ -4923,9 +5156,10 @@
       <vendorCode>№103</vendorCode>
       <param name="Объём горшка">1 л</param>
     </offer>
-    <offer id="№103г" group_id="142" available="true">
+    <offer id="№103г" group_id="142" available="false">
       <name>Кашпо 3 л · Алиссум Stream Deep Lavender</name>
       <price>650</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>14</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/142_alissum-stream-deep-lavender.jpg</picture>
@@ -4945,9 +5179,10 @@
       <vendorCode>№103</vendorCode>
       <param name="Объём горшка">Кашпо (3 л)</param>
     </offer>
-    <offer id="143а" group_id="143" available="true">
+    <offer id="143а" group_id="143" available="false">
       <name>0,2 л · Клубника «Гигантелла»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/143_klubnika-gigantella.jpg</picture>
@@ -4963,9 +5198,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="144а" group_id="144" available="true">
+    <offer id="144а" group_id="144" available="false">
       <name>0,2 л · Клубника «Альба»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/144_klubnika-alba.jpg</picture>
@@ -4981,9 +5217,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="145а" group_id="145" available="true">
+    <offer id="145а" group_id="145" available="false">
       <name>0,2 л · Клубника «Чёрный принц»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/145_klubnika-chernyy-prints.jpg</picture>
@@ -4999,9 +5236,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="146а" group_id="146" available="true">
+    <offer id="146а" group_id="146" available="false">
       <name>0,2 л · Клубника «Машенька»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/146_klubnika-mashenka.jpg</picture>
@@ -5017,9 +5255,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="147а" group_id="147" available="true">
+    <offer id="147а" group_id="147" available="false">
       <name>0,2 л · Клубника «Фестивальная»</name>
       <price>100</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/147_klubnika-festivalnaya.jpg</picture>
@@ -5035,9 +5274,10 @@
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
       <param name="Объём горшка">0,2 л</param>
     </offer>
-    <offer id="148" group_id="148" available="true">
+    <offer id="148" group_id="148" available="false">
       <name>Клубника «Вивара»</name>
       <price>120</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/148_klubnika-vivara.jpg</picture>
@@ -5053,9 +5293,10 @@
 
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
     </offer>
-    <offer id="149" group_id="149" available="true">
+    <offer id="149" group_id="149" available="false">
       <name>Клубника «Кабрилло»</name>
       <price>120</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/149_klubnika-kabrillo.jpg</picture>
@@ -5070,9 +5311,10 @@
 
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
     </offer>
-    <offer id="150" group_id="150" available="true">
+    <offer id="150" group_id="150" available="false">
       <name>Клубника «Крапо 10»</name>
       <price>120</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/150_klubnika-krapo-10.jpg</picture>
@@ -5088,9 +5330,10 @@
 
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
     </offer>
-    <offer id="151" group_id="151" available="true">
+    <offer id="151" group_id="151" available="false">
       <name>Клубника «Мурано»</name>
       <price>120</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/151_klubnika-murano.jpg</picture>
@@ -5105,9 +5348,10 @@
 
 * Фото носит ознакомительный характер и демонстрирует взрослое растение. Вы приобретаете рассаду/саженец.</description>
     </offer>
-    <offer id="152" group_id="152" available="true">
+    <offer id="152" group_id="152" available="false">
       <name>Клубника «Флорис»</name>
       <price>120</price>
+      <count>0</count>
       <currencyId>RUB</currencyId>
       <categoryId>5</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/152_klubnika-floris.jpg</picture>
@@ -5126,6 +5370,7 @@
     <offer id="155" group_id="155" available="true">
       <name>Лук зелёный, пучок 100 г</name>
       <price>60</price>
+      <count>10</count>
       <currencyId>RUB</currencyId>
       <categoryId>25</categoryId>
       <picture>https://raw.githubusercontent.com/skravis/marisad-photos/main/155_luk-zelenyy.jpg</picture>
